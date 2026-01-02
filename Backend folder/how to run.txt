@@ -1,0 +1,19 @@
+cd backend
+npm init -y
+npm install express cors mysql2
+
+
+RUN BACKEND
+node server.js
+npm install byscript
+
+
+
+Frontend
+npx create-react-app frontend
+cd frontend
+npm install axios
+
+
+RUN FRONTEND
+npm run dev

@@ -1,0 +1,8 @@
+
+{
+  "name": "Discover Jharkhand AI",
+  "description": "A high-end, AI-powered platform showcasing the eco-tourism and cultural heritage of Jharkhand, connecting travelers with tribal artisans and hidden landscapes.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
